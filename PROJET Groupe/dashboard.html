@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mindcare - Tableau de bord</title>
+
+  <!-- Police Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Script -->
+  <script defer src="script.js"></script>
+</head>
+
+<body class="theme-dark">
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo sidebar-logo">MINDCARE</div>
+
+      <nav class="sidebar-nav">
+        <a href="#" data-page="accueil" class="active">Accueil</a>
+        <a href="#" data-page="suivi">Mon suivi</a>
+        <a href="#" data-page="seances">Séances</a>
+        <a href="#" data-page="ressources">Ressources</a>
+        <a href="#" data-page="profil">Profil</a>
+        <a href="#" data-page="securite">Sécurité</a>
+      </nav>
+
+      <!-- PROFIL EN BAS -->
+      <div class="sidebar-user" id="userMenuToggle">
+        <div class="avatar">S</div>
+        <div>
+          <div class="user-name">Sophie C.</div>
+          <div class="user-email">sophie@email.com</div>
+        </div>
+      </div>
+
+      <!-- MENU PROFIL -->
+      <div class="user-menu" id="userMenu">
+        <a href="#" data-page="profil" class="user-menu-item">Modifier le profil</a>
+        <a href="#" data-page="securite" class="user-menu-item">Changer le mot de passe</a>
+        <a href="#" class="user-menu-item logout-btn">Déconnexion</a>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="dashboard-main">
+
+      <!-- HEADER AVEC RECHERCHE + NOTIFS + LOGOUT -->
+      <header class="dashboard-header">
+        <div>
+          <h1>Bonjour, Sophie 👋</h1>
+          <p class="dashboard-date">mercredi 6 mai 2026</p>
+        </div>
+
+        <div class="dashboard-tools">
+          <input type="text" class="search-bar" placeholder="Rechercher...">
+          <div class="notif-icon">🔔</div>
+          <button class="logout-btn">Déconnexion</button>
+        </div>
+      </header>
+
+      <!-- PAGES INTERNES -->
+      <section id="page-accueil" class="page active">
+        <h2>Tableau de bord</h2>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">Séances effectuées</span>
+            <span class="stat-value">7</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Jours de suivi</span>
+            <span class="stat-value">14</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Ressources lues</span>
+            <span class="stat-value">3</span>
+          </div>
+        </div>
+
+        <div class="dashboard-content">
+          <div class="mood-card">
+            <h2>Comment vous sentez-vous ?</h2>
+            <div class="mood-options">
+              <button class="mood-btn">😄 <span>Très bien</span></button>
+              <button class="mood-btn active">😊 <span>Bien</span></button>
+              <button class="mood-btn">😐 <span>Moyen</span></button>
+              <button class="mood-btn">😔 <span>Pas bien</span></button>
+            </div>
+            <p class="mood-selected">Humeur enregistrée : <strong>Bien</strong></p>
+          </div>
+
+          <div class="sessions-card">
+            <h2>Prochaines séances</h2>
+            <ul class="sessions-list">
+              <li>
+                <div class="session-title">Thérapie individuelle</div>
+                <div class="session-date">Mardi 6 mai - 14h00</div>
+              </li>
+              <li>
+                <div class="session-title">Suivi bien-être</div>
+                <div class="session-date">Vendredi 9 mai - 10h30</div>
+              </li>
+              <li class="session-past">
+                <div class="session-title">Séance complétée</div>
+                <div class="session-date">Lundi 28 avril - 15h00</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE SUIVI -->
+      <section id="page-suivi" class="page">
+        <h2>Mon suivi</h2>
+        <p>Graphiques, humeur, statistiques détaillées…</p>
+      </section>
+
+      <!-- PAGE SÉANCES -->
+      <section id="page-seances" class="page">
+        <h2>Mes séances</h2>
+        <p>Liste des séances passées et à venir.</p>
+      </section>
+
+      <!-- PAGE RESSOURCES -->
+      <section id="page-ressources" class="page">
+        <h2>Ressources</h2>
+        <p>Articles, exercices, vidéos, outils…</p>
+      </section>
+
+      <!-- PAGE PROFIL -->
+      <section id="page-profil" class="page">
+        <h2>Profil utilisateur</h2>
+        <p>Modifier vos informations personnelles.</p>
+      </section>
+
+      <!-- PAGE SÉCURITÉ -->
+      <section id="page-securite" class="page">
+        <h2>Sécurité</h2>
+        <p>Paramètres de confidentialité et sécurité.</p>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>

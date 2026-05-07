@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mindcare - Accueil</title>
+
+  <!-- Police Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- TON CSS (obligatoire) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Script -->
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-dark">
+  <header class="top-nav fade-in">
+    <div class="logo">MINDCARE</div>
+
+    <!-- MENU BURGER POUR MOBILE -->
+    <div id="burgerMenu" class="burger">☰</div>
+
+    <nav id="mainNav">
+      <a href="index.html" class="active">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="auth.html" class="btn btn-ghost">Se connecter</a>
+      <a href="auth.html" class="btn btn-primary">S'inscrire</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero fade-in">
+      <div class="hero-content">
+        <h1 class="slide-up">Votre espace pour prendre soin de votre esprit.</h1>
+
+        <p class="hero-subtitle slide-up">
+          MindCare vous accompagne avec des outils, des ressources et un soutien professionnel adapté à vos besoins.
+        </p>
+
+        <div class="hero-actions zoom-in">
+          <a href="auth.html" class="btn btn-primary">Commencer maintenant</a>
+          <a href="#services" class="btn btn-secondary">Découvrir nos services</a>
+        </div>
+
+        <div class="hero-badges fade-in">
+          <span>Confidentiel &amp; sécurisé</span>
+          <span>Disponible 24h/24</span>
+          <span>Professionnels certifiés</span>
+          <span>Suivi personnalisé</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section fade-in">
+      <h2>NOS SERVICES</h2>
+      <h3 class="slide-up">Tout ce dont vous avez besoin</h3>
+      <p class="section-subtitle slide-up">
+        Des solutions complètes pour accompagner votre parcours mental et émotionnel.
+      </p>
+
+      <div class="cards-grid fade-in">
+        <article class="card zoom-in">
+          <h4>Thérapie individuelle</h4>
+          <p>
+            Accompagnement personnalisé avec un professionnel certifié, adapté à votre rythme.
+          </p>
+        </article>
+
+        <article class="card zoom-in">
+          <h4>Soutien en ligne</h4>
+          <p>
+            Accédez à de l’aide où que vous soyez, à tout moment depuis votre espace sécurisé.
+          </p>
+        </article>
+
+        <article class="card zoom-in">
+          <h4>Ressources &amp; conseils</h4>
+          <p>
+            Articles, exercices guidés et outils pour mieux comprendre votre santé mentale.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos" class="section fade-in">
+      <h2>À propos</h2>
+      <p class="slide-up">
+        Mindcare est une plateforme dédiée au bien-être mental, pensée pour être simple, accessible
+        et sécurisée. Notre objectif : vous offrir un espace où vous pouvez suivre votre état émotionnel,
+        accéder à des ressources fiables et échanger avec des professionnels.
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section fade-in">
+      <h2>Contact</h2>
+      <p class="slide-up">Une question, un besoin spécifique ? Écrivez-nous :</p>
+
+      <form class="contact-form zoom-in">
+        <div class="form-group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" placeholder="Votre nom">
+        </div>
+        <div class="form-group">
+          <label for="email-contact">Email</label>
+          <input type="email" id="email-contact" placeholder="votre@email.com">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Votre message..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer fade-in">
+    <span>© 2026 MINDCARE — Écouter — Accompagner — Agir.</span>
+  </footer>
+</body>
+</html>
